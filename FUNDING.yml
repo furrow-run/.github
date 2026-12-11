@@ -1,0 +1,2 @@
+# Shows a "Sponsor" button on every Furrow repo, linking to the donation addresses.
+custom: ["https://github.com/furrow-run/.github/blob/main/profile/README.md#support-furrow"]
